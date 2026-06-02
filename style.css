@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(
+        rgba(21,101,192,0.7),
+        rgba(245,124,0,0.7)
+    ),
+    url("https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=1500");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.overlay h1{
+    font-size:4rem;
+}
+
+.overlay p{
+    font-size:1.5rem;
+    margin:20px 0;
+}
+
+.btn{
+    background:#fff;
+    color:#f57c00;
+    padding:15px 30px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:50px 10%;
+}
+
+h2{
+    color:#1565c0;
+    margin-bottom:20px;
+}
+
+.escola img,
+.ia-image img{
+    width:100%;
+    max-width:700px;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+}
+
+.projeto{
+    background:white;
+}
+
+ul{
+    margin-top:10px;
+    margin-left:20px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:500px;
+}
+
+input{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    padding:12px;
+    border:none;
+    background:#f57c00;
+    color:white;
+    cursor:pointer;
+    border-radius:8px;
+    font-size:16px;
+}
+
+button:hover{
+    background:#d96d00;
+}
+
+#mensagem{
+    margin-top:20px;
+    font-weight:bold;
+    color:green;
+}
+
+.contador{
+    margin-top:20px;
+}
+
+#contador{
+    font-size:2rem;
+    color:#f57c00;
+}
+
+.dev{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+}
+
+.dev h2{
+    color:white;
+}
+
+.dev img{
+    width:180px;
+    border-radius:50%;
+    margin:20px 0;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    .overlay h1{
+        font-size:2.5rem;
+    }
+
+    .overlay p{
+        font-size:1.1rem;
+    }
+
+}
